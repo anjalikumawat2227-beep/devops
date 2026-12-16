@@ -37,4 +37,8 @@ services:
 networks:
     production:
       driver: bridge
+
+volumes:
+  mongo-data:
+  redis-data:
     
