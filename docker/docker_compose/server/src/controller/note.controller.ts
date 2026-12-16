@@ -1,7 +1,7 @@
 import type { Request, Response } from "express"
 import { isObjectIdOrHexString } from "mongoose"
 import NoteDAO from "../DAO/note.dao.js"
-import type { NoteFields } from "../../models/note.model.js"
+import type { NoteFields } from "../models/note.model.js"
 import sendResponse from "../utils/response.utils.js"
 
 type NoteRequest = Request<{ id: string }>
