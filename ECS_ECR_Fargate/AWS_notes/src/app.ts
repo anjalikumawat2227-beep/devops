@@ -14,7 +14,9 @@ app.use(express.json());
 app.get("/api/health",(req,res)=>{
     res.status(200).json({status:"ok"})
 })
-
+app.get("/api/hello",(req,res)=>{
+    res.status(200).json({status:"hello world"})
+})
 
 app.use("/api/notes", notes);
 app.use((_req, res) => {
